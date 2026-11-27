@@ -1,0 +1,12 @@
+{
+  "sdk_root": "",
+  "avd_home": "",
+  "data_dir": "data",
+  "quickboot": true,
+  "ports": {},
+  "experimental_avds": [],
+  "download_proxy": {
+    "mode": "system",
+    "url": ""
+  }
+}
